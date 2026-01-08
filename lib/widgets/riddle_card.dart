@@ -10,8 +10,8 @@ class RiddleCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Container(
-      constraints: const BoxConstraints(maxWidth: 400),
-      decoration: BoxDecoration(border: Border.all()),
+      alignment: Alignment.center,
+      decoration: BoxDecoration(border: Border.all(color: Colors.grey)),
       padding: const EdgeInsets.all(16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

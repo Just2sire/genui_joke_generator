@@ -1,4 +1,5 @@
 import "package:flutter/material.dart";
+import "package:google_fonts/google_fonts.dart";
 
 /// Defines the color palette for the application, focusing on a Brown/Coffee aesthetic.
 class AppColors {
@@ -34,6 +35,7 @@ class AppTheme {
     brightness: Brightness.light,
     primaryColor: AppColors.primary,
     scaffoldBackgroundColor: AppColors.backgroundLight,
+    fontFamily: GoogleFonts.poppins().fontFamily,
 
     colorScheme: ColorScheme.fromSeed(
       seedColor: AppColors.primary,
@@ -116,6 +118,7 @@ class AppTheme {
     brightness: Brightness.dark,
     primaryColor: AppColors.primaryLight,
     scaffoldBackgroundColor: AppColors.backgroundDark,
+    fontFamily: GoogleFonts.poppins().fontFamily,
 
     colorScheme: ColorScheme.fromSeed(
       seedColor: AppColors.primary,

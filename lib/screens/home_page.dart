@@ -133,16 +133,21 @@ class _HomePageState extends State<HomePage> {
               child: Row(
                 children: [
                   Expanded(
-                    child: TextField(
-                      controller: _textController,
-                      enabled: !_genUiConversation.isProcessing.value,
-                      decoration: const InputDecoration(
-                        hintText: "Enter a message",
-                        enabledBorder: UnderlineInputBorder(),
-                        border: UnderlineInputBorder(
-                          borderSide: BorderSide(color: Colors.grey),
-                        ),
-                      ),
+                    child: ValueListenableBuilder(
+                      valueListenable: _genUiConversation.isProcessing,
+                      builder: (context, isProcessing, child) {
+                        return TextField(
+                          controller: _textController,
+                          enabled: !isProcessing,
+                          decoration: const InputDecoration(
+                            hintText: "Enter a message",
+                            enabledBorder: UnderlineInputBorder(),
+                            border: UnderlineInputBorder(
+                              borderSide: BorderSide(color: Colors.grey),
+                            ),
+                          ),
+                        );
+                      },
                     ),
                   ),
                   const SizedBox(width: 16),
